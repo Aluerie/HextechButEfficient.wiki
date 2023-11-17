@@ -1,3 +1,0 @@
-- [X] Mass-Disenchant Champion Shards accounting for Mastery levels.
-- [ ] Mass-Open BE related loot.
-- [ ] Upgrade Champion Mastery if available.
