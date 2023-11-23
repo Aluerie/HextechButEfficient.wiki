@@ -13,6 +13,8 @@ to convert my code into `.exe` file.
 * Choose Window-based
 * choose `One Directory`
 * choose the icon
+* Extra files -> Folder -> Assets -> put in root
+* Advanced -> name: HextechButEfficient
 
 or the command
 ```ps1
