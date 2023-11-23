@@ -9,7 +9,7 @@ auto-py-to-exe
 
 to convert my code into `.exe` file. 
 
-* choose `main.py`
+* choose `__main__.py`
 * choose `One Directory`
 * choose the icon
 
