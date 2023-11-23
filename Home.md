@@ -13,13 +13,14 @@ to convert my code into `.exe` file.
 * Choose Window-based
 * choose `One Directory`
 * choose the icon
-* Extra files -> Folder -> Assets -> put in root
 * Advanced -> name: HextechButEfficient
 
 or the command
 ```ps1
-pyinstaller --noconfirm --onedir --windowed --icon "D:/LAPTOP/HextechButEfficient/assets/icons/sivir_icon.ico" --name "HextechButEfficient" --add-data "D:/LAPTOP/HextechButEfficient/assets;."  "D:/LAPTOP/HextechButEfficient/__main__.py"
+pyinstaller --noconfirm --onedir --windowed --icon "D:/LAPTOP/HextechButEfficient/assets/icons/sivir_icon.ico" --name "HextechButEfficient"  "D:/LAPTOP/HextechButEfficient/__main__.py"
 ```
+
+Then copy paste `assets` folder to the root of the new folder. Idk why it cant properly copy assets into exe-root. 
 
 After generating the output go there and copy-paste our `assets/` folder there since `auto-py-to-exe` doesn't add them properly into the root (or am I stupid?).
 
