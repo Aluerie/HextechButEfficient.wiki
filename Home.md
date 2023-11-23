@@ -16,7 +16,7 @@ to convert my code into `.exe` file.
 
 or the command
 ```ps1
-pyinstaller --noconfirm --onedir --windowed --icon "D:/LAPTOP/HextechButEfficient/assets/icons/sivir_icon.ico" --name "HextechButEfficient"  ""
+pyinstaller --noconfirm --onedir --windowed --icon "D:/LAPTOP/HextechButEfficient/assets/icons/sivir_icon.ico" --name "HextechButEfficient"  "D:/LAPTOP/HextechButEfficient/__main__.py"
 ```
 
 After generating the output go there and copy-paste our `assets/` folder there since `auto-py-to-exe` doesn't add them properly into the root (or am I stupid?).
