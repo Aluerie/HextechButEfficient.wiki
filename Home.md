@@ -7,6 +7,8 @@ I use
 auto-py-to-exe
 ```
 
+which is installed with `pip install auto-py-to-exe`
+
 to convert my code into `.exe` file. 
 
 * choose `__main__.py`
