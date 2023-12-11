@@ -1,5 +1,7 @@
 Welcome to the HextechButEfficient wiki!
 
+There you can find extra information that doesn't really fit into README.md format. 
+
 ## 🧑‍💻 Development note
 
 I use 
