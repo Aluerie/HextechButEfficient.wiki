@@ -1,6 +1,6 @@
 Welcome to the HextechButEfficient wiki!
 
-There you can find extra information that doesn't really fit into README.md format. 
+There you can find extra information that doesn't really fit into README.md format or just notes that I save purely for myself. 
 
 ## 🧑‍💻 Development note
 
